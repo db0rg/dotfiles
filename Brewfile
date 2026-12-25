@@ -26,7 +26,7 @@ brew "zsh-completions"
 brew "zsh-fast-syntax-highlighting"
 
 # apps
-cask "alfred@5" # stay on 5: the current licence is for this version
+cask "alfred"
 cask "discord"
 cask "font-fira-code-nerd-font"
 cask "google-chrome"
