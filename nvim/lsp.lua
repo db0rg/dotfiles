@@ -1,14 +1,13 @@
 local vim = vim
-local coq = require "coq"
 
 -- Setup Pyright
 
-vim.lsp.config("pyright", coq.lsp_ensure_capabilities({
+vim.lsp.config("pyright", {
 	cmd = {'pyright-langserver', '--stdio'},
 	cmd_env = {
 		NODE_OPTIONS = "--max-old-space-size=8192"
 	},
-}))
+})
 vim.lsp.enable("pyright")
 vim.lsp.enable("ruff")
 
