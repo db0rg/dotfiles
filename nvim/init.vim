@@ -262,3 +262,5 @@ endfunction
 command! -nargs=* -bang RGBuffers call RipgrepBuffers(<q-args>, <bang>0)
 nnoremap <leader>? :RGBuffers<CR>
 vnoremap <leader>? :call VisualCmdWithQuotedSelection('RGBuffers')<CR>
+
+let g:tidal_boot = '/Users/devi/.local/share/nvim/site/pack/plugins/start/vim-tidal/Tidal.ghci'

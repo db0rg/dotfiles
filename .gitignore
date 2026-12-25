@@ -3,3 +3,4 @@
 *.zwc.old
 .tags
 .DS_Store
+vim/undodir/

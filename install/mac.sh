@@ -38,8 +38,9 @@ function {
 
 # brews
 function {
+	# todo check which other ones here are deleted
 	local brews_to_install=(kakoune tmux ripgrep bat lf graphviz zsh-autosuggestions zsh-fast-syntax-highlighting python)
-	local brews_to_install=($brews_to_install coreutils entr exa findutils gawk go inetutils jq ul/kak-lsp/kak-lsp)
+	local brews_to_install=($brews_to_install coreutils entr findutils gawk go inetutils jq ul/kak-lsp/kak-lsp)
 	local brews_to_install=($brews_to_install mawk rsync stdman tealdeer wget fd fzf zsh-completions)
 	for brew in $brews_to_install; do
 		if ! brew list $brew &> /dev/null; then
